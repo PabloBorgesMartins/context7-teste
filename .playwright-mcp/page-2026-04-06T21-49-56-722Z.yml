@@ -1,0 +1,45 @@
+- generic [active]:
+  - alert [ref=e1]
+  - dialog [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - heading "Build Error" [level=1] [ref=e7]
+        - paragraph [ref=e8]: Failed to compile
+        - generic [ref=e9]:
+          - text: Next.js (14.2.35) is outdated
+          - link "(learn more)" [ref=e11] [cursor=pointer]:
+            - /url: https://nextjs.org/docs/messages/version-staleness
+      - generic [ref=e12]:
+        - generic [ref=e13]:
+          - link "./app/page.tsx:2:1" [ref=e14] [cursor=pointer]:
+            - text: ./app/page.tsx:2:1
+            - img [ref=e15]
+          - generic [ref=e19]:
+            - generic [ref=e20]: Module not found
+            - generic [ref=e21]: ": Can't resolve '"
+            - text: "@/lib/auth"
+            - generic [ref=e22]: "'"
+            - generic [ref=e23]: 1 |
+            - text: import
+            - generic [ref=e24]: "{ headers }"
+            - text: from "next/headers"; >
+            - generic [ref=e25]: 2 |
+            - text: import
+            - generic [ref=e26]: "{ auth }"
+            - text: from "@/lib/auth";
+            - generic [ref=e27]: "|"
+            - text: ^
+            - generic [ref=e28]: 3 |
+            - text: import
+            - generic [ref=e29]: "{"
+            - text: AuthControls
+            - generic [ref=e30]: "}"
+            - text: from "@/components/AuthControls";
+            - generic [ref=e31]: 4 |
+            - generic [ref=e32]: 5 |
+            - text: export default async function HomePage
+            - generic [ref=e33]: "() {"
+            - link "https://nextjs.org/docs/messages/module-not-found" [ref=e35] [cursor=pointer]:
+              - /url: https://nextjs.org/docs/messages/module-not-found
+        - contentinfo [ref=e36]:
+          - paragraph [ref=e37]: This error occurred during the build process and can only be dismissed by fixing the error.

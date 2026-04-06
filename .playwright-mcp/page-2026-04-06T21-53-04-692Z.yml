@@ -1,0 +1,11 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]:
+        - paragraph [ref=e5]: Demo Next.js + Better Auth
+        - heading "Hello World" [level=1] [ref=e6]
+        - paragraph [ref=e7]: Você não está logado. Clique no botão para entrar com GitHub.
+      - button "Entrar com GitHub" [ref=e9] [cursor=pointer]:
+        - img [ref=e10]
+        - text: Entrar com GitHub
+  - alert [ref=e12]

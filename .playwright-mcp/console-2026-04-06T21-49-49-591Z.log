@@ -1,0 +1,243 @@
+[    6718ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/:0
+[    7015ms] ModuleBuildError: Module build failed (from ./node_modules/next/dist/build/webpack/loaders/postcss-loader/src/index.js):
+Error: Your custom PostCSS configuration must export a `plugins` key.
+    at getPostCssPlugins (C:\Users\Pablo\Desktop\GIT\context7-teste\node_modules\next\dist\build\webpack\config\blocks\css\plugins.js:106:15)
+    at async C:\Users\Pablo\Desktop\GIT\context7-teste\node_modules\next\dist\build\webpack\config\blocks\css\index.js:124:36
+    at async C:\Users\Pablo\Desktop\GIT\context7-teste\node_modules\next\dist\build\webpack\loaders\postcss-loader\src\index.js:51:40
+    at async Span.traceAsyncFn (C:\Users\Pablo\Desktop\GIT\context7-teste\node_modules\next\dist\trace\trace.js:154:20)
+    at getPostCssPlugins (C:\Users\Pablo\Desktop\GIT\context7-teste\node_modules\next\dist\build\webpack\config\blocks\css\plugins.js:106:15)
+    at async C:\Users\Pablo\Desktop\GIT\context7-teste\node_modules\next\dist\build\webpack\config\blocks\css\index.js:124:36
+    at async C:\Users\Pablo\Desktop\GIT\context7-teste\node_modules\next\dist\build\webpack\loaders\postcss-loader\src\index.js:51:40
+    at async Span.traceAsyncFn (C:\Users\Pablo\Desktop\GIT\context7-teste\node_modules\next\dist\trace\trace.js:154:20)
+    at getPostCssPlugins (file://C:\Users\Pablo\Desktop\GIT\context7-teste\node_modules\next\dist\build\webpack\config\blocks\css\plugins.js:106:15)
+    at async (file://C:\Users\Pablo\Desktop\GIT\context7-teste\node_modules\next\dist\build\webpack\config\blocks\css\index.js:124:36)
+    at async (file://C:\Users\Pablo\Desktop\GIT\context7-teste\node_modules\next\dist\build\webpack\loaders\postcss-loader\src\index.js:51:40)
+    at async Span.traceAsyncFn (file://C:\Users\Pablo\Desktop\GIT\context7-teste\node_modules\next\dist\trace\trace.js:154:20)
+    at processResult (file://C:\Users\Pablo\Desktop\GIT\context7-teste\node_modules\next\dist\compiled\webpack\bundle5.js:28:400590)
+    at <unknown> (file://C:\Users\Pablo\Desktop\GIT\context7-teste\node_modules\next\dist\compiled\webpack\bundle5.js:28:402302)
+    at <unknown> (file://C:\Users\Pablo\Desktop\GIT\context7-teste\node_modules\next\dist\compiled\loader-runner\LoaderRunner.js:1:8645)
+    at <unknown> (file://C:\Users\Pablo\Desktop\GIT\context7-teste\node_modules\next\dist\compiled\loader-runner\LoaderRunner.js:1:5828)
+    at r.callback (file://C:\Users\Pablo\Desktop\GIT\context7-teste\node_modules\next\dist\compiled\loader-runner\LoaderRunner.js:1:4039)
+    at <unknown> (file://C:\Users\Pablo\Desktop\GIT\context7-teste\node_modules\next\dist\build\webpack\loaders\postcss-loader\src\index.js:113:37)
+[    7013ms] [LOG] [HMR] connected @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/pages/websocket.js:38
+[    7017ms] [ERROR] ./app/page.tsx:2:1
+Module not found: Can't resolve '@/lib/auth'
+  1 | import { headers } from "next/headers";
+> 2 | import { auth } from "@/lib/auth";
+    | ^
+  3 | import { AuthControls } from "@/components/AuthControls";
+  4 |
+  5 | export default async function HomePage() {
+
+https://nextjs.org/docs/messages/module-not-found @ chrome-extension://fmkadmapgofadopljbjfkapdkoienihi/build/installHook.js:0
+[    7018ms] [ERROR] ./app/page.tsx:3:1
+Module not found: Can't resolve '@/components/AuthControls'
+  1 | import { headers } from "next/headers";
+  2 | import { auth } from "@/lib/auth";
+> 3 | import { AuthControls } from "@/components/AuthControls";
+    | ^
+  4 |
+  5 | export default async function HomePage() {
+  6 |   const session = await auth.api.getSession({ headers: await headers() });
+
+https://nextjs.org/docs/messages/module-not-found @ chrome-extension://fmkadmapgofadopljbjfkapdkoienihi/build/installHook.js:0
+[    7049ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/favicon.ico:0
+[   88907ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr' failed:  @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/pages/websocket.js:63
+[   92264ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/webpack-hmr' failed:  @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/pages/websocket.js:63
+[   95090ms] [LOG] [HMR] connected @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/pages/websocket.js:38
+[   95122ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/pages/hot-reloader-client.js:221
+[   96259ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/pages/hot-reloader-client.js:221
+[   96645ms] [ERROR] ./app/page.tsx:2:1
+Module not found: Can't resolve '@/lib/auth'
+  1 | import { headers } from "next/headers";
+> 2 | import { auth } from "@/lib/auth";
+    | ^
+  3 | import { AuthControls } from "@/components/AuthControls";
+  4 |
+  5 | export default async function HomePage() {
+
+https://nextjs.org/docs/messages/module-not-found @ chrome-extension://fmkadmapgofadopljbjfkapdkoienihi/build/installHook.js:0
+[   96645ms] [ERROR] ./app/page.tsx:3:1
+Module not found: Can't resolve '@/components/AuthControls'
+  1 | import { headers } from "next/headers";
+  2 | import { auth } from "@/lib/auth";
+> 3 | import { AuthControls } from "@/components/AuthControls";
+    | ^
+  4 |
+  5 | export default async function HomePage() {
+  6 |   const session = await auth.api.getSession({ headers: await headers() });
+
+https://nextjs.org/docs/messages/module-not-found @ chrome-extension://fmkadmapgofadopljbjfkapdkoienihi/build/installHook.js:0
+[  103589ms] [ERROR] ./app/page.tsx:2:1
+Module not found: Can't resolve '@/lib/auth'
+  1 | import { headers } from "next/headers";
+> 2 | import { auth } from "@/lib/auth";
+    | ^
+  3 | import { AuthControls } from "@/components/AuthControls";
+  4 |
+  5 | export default async function HomePage() {
+
+https://nextjs.org/docs/messages/module-not-found @ chrome-extension://fmkadmapgofadopljbjfkapdkoienihi/build/installHook.js:0
+[  103589ms] [ERROR] ./app/page.tsx:3:1
+Module not found: Can't resolve '@/components/AuthControls'
+  1 | import { headers } from "next/headers";
+  2 | import { auth } from "@/lib/auth";
+> 3 | import { AuthControls } from "@/components/AuthControls";
+    | ^
+  4 |
+  5 | export default async function HomePage() {
+  6 |   const session = await auth.api.getSession({ headers: await headers() });
+
+https://nextjs.org/docs/messages/module-not-found @ chrome-extension://fmkadmapgofadopljbjfkapdkoienihi/build/installHook.js:0
+[  106616ms] [ERROR] ./app/page.tsx:2:1
+Module not found: Can't resolve '@/lib/auth'
+  1 | import { headers } from "next/headers";
+> 2 | import { auth } from "@/lib/auth";
+    | ^
+  3 | import { AuthControls } from "@/components/AuthControls";
+  4 |
+  5 | export default async function HomePage() {
+
+https://nextjs.org/docs/messages/module-not-found @ chrome-extension://fmkadmapgofadopljbjfkapdkoienihi/build/installHook.js:0
+[  106617ms] [ERROR] ./app/page.tsx:3:1
+Module not found: Can't resolve '@/components/AuthControls'
+  1 | import { headers } from "next/headers";
+  2 | import { auth } from "@/lib/auth";
+> 3 | import { AuthControls } from "@/components/AuthControls";
+    | ^
+  4 |
+  5 | export default async function HomePage() {
+  6 |   const session = await auth.api.getSession({ headers: await headers() });
+
+https://nextjs.org/docs/messages/module-not-found @ chrome-extension://fmkadmapgofadopljbjfkapdkoienihi/build/installHook.js:0
+[  106687ms] [ERROR] ./app/page.tsx:2:1
+Module not found: Can't resolve '@/lib/auth'
+  1 | import { headers } from "next/headers";
+> 2 | import { auth } from "@/lib/auth";
+    | ^
+  3 | import { AuthControls } from "@/components/AuthControls";
+  4 |
+  5 | export default async function HomePage() {
+
+https://nextjs.org/docs/messages/module-not-found @ chrome-extension://fmkadmapgofadopljbjfkapdkoienihi/build/installHook.js:0
+[  106687ms] [ERROR] ./app/page.tsx:3:1
+Module not found: Can't resolve '@/components/AuthControls'
+  1 | import { headers } from "next/headers";
+  2 | import { auth } from "@/lib/auth";
+> 3 | import { AuthControls } from "@/components/AuthControls";
+    | ^
+  4 |
+  5 | export default async function HomePage() {
+  6 |   const session = await auth.api.getSession({ headers: await headers() });
+
+https://nextjs.org/docs/messages/module-not-found @ chrome-extension://fmkadmapgofadopljbjfkapdkoienihi/build/installHook.js:0
+[  106943ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/_next/static/webpack/05d197d1e545a06b.webpack.hot-update.json:0
+[  106943ms] [WARNING] [Fast Refresh] performing full reload
+
+Fast Refresh will perform a full reload when you edit a file that's imported by modules outside of the React rendering tree.
+You might have a file which exports a React component but also exports a value that is imported by a non-React component file.
+Consider migrating the non-React component export to a separate file and importing it into both files.
+
+It is also possible the parent component of the component you edited is a class component, which disables Fast Refresh.
+Fast Refresh requires at least one parent function component in your React tree. @ chrome-extension://fmkadmapgofadopljbjfkapdkoienihi/build/installHook.js:0
+[  106987ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/:0
+[  107175ms] Error: Module not found: Can't resolve '@/lib/auth'
+  1 | import { headers } from "next/headers";
+> 2 | import { auth } from "@/lib/auth";
+    | ^
+  3 | import { AuthControls } from "@/components/AuthControls";
+  4 |
+  5 | export default async function HomePage() {
+
+https://nextjs.org/docs/messages/module-not-found
+
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at getNotFoundError (file://C:\Users\Pablo\Desktop\GIT\context7-teste\node_modules\next\dist\build\webpack\plugins\wellknown-errors-plugin\parseNotFoundError.js:124:16)
+    at async getModuleBuildError (file://C:\Users\Pablo\Desktop\GIT\context7-teste\node_modules\next\dist\build\webpack\plugins\wellknown-errors-plugin\webpackModuleError.js:104:27)
+    at async (file://C:\Users\Pablo\Desktop\GIT\context7-teste\node_modules\next\dist\build\webpack\plugins\wellknown-errors-plugin\index.js:29:49)
+    at async (file://C:\Users\Pablo\Desktop\GIT\context7-teste\node_modules\next\dist\build\webpack\plugins\wellknown-errors-plugin\index.js:27:21)
+[  107177ms] [LOG] [HMR] connected @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/pages/websocket.js:38
+[  107178ms] [ERROR] ./app/page.tsx:2:1
+Module not found: Can't resolve '@/lib/auth'
+  1 | import { headers } from "next/headers";
+> 2 | import { auth } from "@/lib/auth";
+    | ^
+  3 | import { AuthControls } from "@/components/AuthControls";
+  4 |
+  5 | export default async function HomePage() {
+
+https://nextjs.org/docs/messages/module-not-found @ chrome-extension://fmkadmapgofadopljbjfkapdkoienihi/build/installHook.js:0
+[  107178ms] [ERROR] ./app/page.tsx:3:1
+Module not found: Can't resolve '@/components/AuthControls'
+  1 | import { headers } from "next/headers";
+  2 | import { auth } from "@/lib/auth";
+> 3 | import { AuthControls } from "@/components/AuthControls";
+    | ^
+  4 |
+  5 | export default async function HomePage() {
+  6 |   const session = await auth.api.getSession({ headers: await headers() });
+
+https://nextjs.org/docs/messages/module-not-found @ chrome-extension://fmkadmapgofadopljbjfkapdkoienihi/build/installHook.js:0
+[  127895ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/pages/hot-reloader-client.js:221
+[  129812ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/pages/hot-reloader-client.js:221
+[  130077ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/_next/static/webpack/05d197d1e545a06b.webpack.hot-update.json:0
+[  130077ms] [WARNING] [Fast Refresh] performing full reload because your application had an unrecoverable error @ chrome-extension://fmkadmapgofadopljbjfkapdkoienihi/build/installHook.js:0
+[  130359ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/:0
+[  130657ms] Invalid base URL: /api/auth. Please provide a valid base URL.
+[  130661ms] Invalid base URL: /api/auth. Please provide a valid base URL.
+[  130661ms] Invalid base URL: /api/auth. Please provide a valid base URL.
+[  130661ms] Invalid base URL: /api/auth. Please provide a valid base URL.
+[  130662ms] Invalid base URL: /api/auth. Please provide a valid base URL.
+[  130663ms] Invalid base URL: /api/auth. Please provide a valid base URL.
+[  130663ms] Invalid base URL: /api/auth. Please provide a valid base URL.
+[  130663ms] Invalid base URL: /api/auth. Please provide a valid base URL.
+[  130663ms] Invalid base URL: /api/auth. Please provide a valid base URL.
+[  130664ms] Invalid base URL: /api/auth. Please provide a valid base URL.
+[  130665ms] Invalid base URL: /api/auth. Please provide a valid base URL.
+[  130665ms] Invalid base URL: /api/auth. Please provide a valid base URL.
+[  130665ms] Invalid base URL: /api/auth. Please provide a valid base URL.
+[  130665ms] Invalid base URL: /api/auth. Please provide a valid base URL.
+[  130667ms] Invalid base URL: /api/auth. Please provide a valid base URL.
+[  130667ms] Invalid base URL: /api/auth. Please provide a valid base URL.
+[  130667ms] Invalid base URL: /api/auth. Please provide a valid base URL.
+[  130667ms] Invalid base URL: /api/auth. Please provide a valid base URL.
+[  130667ms] Invalid base URL: /api/auth. Please provide a valid base URL.
+[  130667ms] Invalid base URL: /api/auth. Please provide a valid base URL.
+[  130670ms] [ERROR] The above error occurred in the <NotFoundErrorBoundary> component:
+
+    at Lazy
+    at div
+    at main
+    at HomePage (Server)
+    at InnerLayoutRouter (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/layout-router.js:243:11)
+    at RedirectErrorBoundary (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/redirect-boundary.js:74:9)
+    at RedirectBoundary (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/redirect-boundary.js:82:11)
+    at NotFoundErrorBoundary (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/not-found-boundary.js:76:9)
+    at NotFoundBoundary (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/not-found-boundary.js:84:11)
+    at LoadingBoundary (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/layout-router.js:349:11)
+    at ErrorBoundary (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/error-boundary.js:160:11)
+    at InnerScrollAndFocusHandler (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/layout-router.js:153:9)
+    at ScrollAndFocusHandler (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/layout-router.js:228:11)
+    at RenderFromTemplateContext (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/render-from-template-context.js:16:44)
+    at OuterLayoutRouter (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/layout-router.js:370:11)
+    at body
+    at html
+    at RootLayout (Server)
+    at RedirectErrorBoundary (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/redirect-boundary.js:74:9)
+    at RedirectBoundary (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/redirect-boundary.js:82:11)
+    at NotFoundErrorBoundary (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/not-found-boundary.js:76:9)
+    at NotFoundBoundary (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/not-found-boundary.js:84:11)
+    at DevRootNotFoundBoundary (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/dev-root-not-found-boundary.js:33:11)
+    at ReactDevOverlay (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/react-dev-overlay/app/ReactDevOverlay.js:87:9)
+    at HotReload (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/react-dev-overlay/app/hot-reloader-client.js:321:11)
+    at Router (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/app-router.js:207:11)
+    at ErrorBoundaryHandler (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/error-boundary.js:113:9)
+    at ErrorBoundary (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/error-boundary.js:160:11)
+    at AppRouter (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/app-router.js:585:13)
+    at ServerRoot (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:112:27)
+    at Root (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:117:11)
+    at ReactDevOverlay (webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/react-dev-overlay/app/ReactDevOverlay.js:87:9)
+
+React will try to recreate this component tree from scratch using the error boundary you provided, ErrorBoundaryHandler. @ chrome-extension://fmkadmapgofadopljbjfkapdkoienihi/build/installHook.js:0
+[  130672ms] Invalid base URL: /api/auth. Please provide a valid base URL.
+[  133677ms] [WARNING] The resource http://localhost:3000/_next/static/css/app/layout.css?v=1775512319726 was preloaded using link preload but not used within a few seconds from the window's load event. Please make sure it has an appropriate `as` value and it is preloaded intentionally. @ http://localhost:3000/:0
